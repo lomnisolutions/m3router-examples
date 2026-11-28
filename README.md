@@ -13,7 +13,7 @@ client = OpenAI(
 )
 
 response = client.chat.completions.create(
-    model="m3",                             # 3. any model enabled on your key
+    model="LingxiNova-M3",                  # 3. any model enabled on your key
     messages=[{"role": "user", "content": "Hello"}],
 )
 print(response.choices[0].message.content)
@@ -39,7 +39,7 @@ Full guide: **[Quickstart](https://m3router.ai/quickstart.html)** · [Models](ht
    node hello.mjs
 
    # cURL
-   ./curl/hello.sh m3
+   ./curl/hello.sh LingxiNova-M3
    ```
 
 ## Choosing models
@@ -51,7 +51,7 @@ Model IDs change as new models are added, so **every model ID used in these exam
 
 Edit the IDs there, or override them with environment variables (`M3ROUTER_MODEL`, `M3ROUTER_MODEL_DEEPSEEK`, `M3ROUTER_MODEL_KIMI`, `M3ROUTER_MODEL_GLM`). The current list of models is on the [Models page](https://m3router.ai/models.html) and in your console.
 
-`m3` is one of M3Router's **M Series** smart-routing models: each request is checked for difficulty, routine work runs on cost-efficient models and hard requests move up to a flagship model. Call a specific model if you need the same model on every call.
+`LingxiNova-M3` is one of M3Router's **M Series** smart-routing models: each request is checked for difficulty, routine work runs on cost-efficient models and hard requests move up to a flagship model. Call a specific model if you need the same model on every call.
 
 ## Examples
 

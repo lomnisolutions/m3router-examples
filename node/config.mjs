@@ -5,8 +5,8 @@
 import OpenAI from "openai";
 
 export const MODELS = {
-  default: process.env.M3ROUTER_MODEL ?? "m3", // M Series smart-routing model
-  deepseek: process.env.M3ROUTER_MODEL_DEEPSEEK ?? "deepseek-v4.1-flash-1017",
+  default: process.env.M3ROUTER_MODEL ?? "LingxiNova-M3", // M Series smart-routing model
+  deepseek: process.env.M3ROUTER_MODEL_DEEPSEEK ?? "deepseek-flash",
   kimi: process.env.M3ROUTER_MODEL_KIMI ?? "kimi-k3",
   glm: process.env.M3ROUTER_MODEL_GLM ?? "glm-5.3-flash",
 };

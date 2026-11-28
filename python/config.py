@@ -13,8 +13,8 @@ API_KEY = os.environ.get("M3ROUTER_API_KEY", "YOUR_API_KEY")
 BASE_URL = os.environ.get("M3ROUTER_BASE_URL", "https://m3router.ai/v1")
 
 MODELS = {
-    "default": os.environ.get("M3ROUTER_MODEL", "m3"),  # M Series smart-routing model
-    "deepseek": os.environ.get("M3ROUTER_MODEL_DEEPSEEK", "deepseek-v4.1-flash-1017"),
+    "default": os.environ.get("M3ROUTER_MODEL", "LingxiNova-M3"),  # M Series smart-routing model
+    "deepseek": os.environ.get("M3ROUTER_MODEL_DEEPSEEK", "deepseek-flash"),
     "kimi": os.environ.get("M3ROUTER_MODEL_KIMI", "kimi-k3"),
     "glm": os.environ.get("M3ROUTER_MODEL_GLM", "glm-5.3-flash"),
 }
